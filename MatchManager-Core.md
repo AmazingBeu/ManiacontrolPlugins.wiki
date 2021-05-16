@@ -12,6 +12,12 @@ Start the match
 
 Interrupts the game
 
+### //matchrecover
+
+Start a match with giving the right number of points to the players of a previous match. The order of the maps and the number of rounds are not yet managed, it will have to be done manually.
+
+Run the command to have the explanations.
+
 ### //matchendround
 
 End the current round without counting it (won't add the points of people who have finished the map).
