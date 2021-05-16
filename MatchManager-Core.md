@@ -44,7 +44,7 @@ Will interrupt the pause.
 
 ### /pause
 
-If allowed in the configuration, this will automatically start a pause after the round, and will last what is configured.
+If allowed in the configuration, this will automatically start a pause after the round, and will remain for the time set.
 
 ### /ready
 
