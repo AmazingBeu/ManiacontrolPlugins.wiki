@@ -1,4 +1,4 @@
-Go on https://console.cloud.google.com/ and accept Terms of Services
+Go on https://console.cloud.google.com/ and accept the "Terms of Services"
 
 Go to API & Services
 
