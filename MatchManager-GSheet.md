@@ -1,8 +1,8 @@
-Go on https://console.cloud.google.com/
-
-Accept condition 
+Go on https://console.cloud.google.com/ and accept Terms of Services
 
 Go to API & Services
+
+![](https://github.com/AmazingBeu/ManiacontrolPlugins/raw/master/docs/MatchManagerGSheet/Dashboard.png)
 
 Create a new project
 
@@ -23,6 +23,16 @@ On the next page, you need to add a new scope. Search for Google Sheet and choos
 Then you can define test users.
 Your application will be in test mode by default and will therefore require each email address to be added to this list. You can leave it blank and switch the application to production mode later.
 
+Then click on Librairy, add Google Sheet, go to Credentials, click on "Create Credentials" and choose "OAuth Client ID".
+
+In the list of application types, choose "TVs and Limited Input Devices", and define a name.
+
+![](https://github.com/AmazingBeu/ManiacontrolPlugins/raw/master/docs/MatchManagerGSheet/Create%20Credential.png)
+
+After that, you should have the Client ID and the Client Secret, note them, you will need to use them to configure the plugin.
+
+![](https://github.com/AmazingBeu/ManiacontrolPlugins/raw/master/docs/MatchManagerGSheet/Credentials.png)
+
 
 Next, you will need the speadsheet ID. This must be done by someone with full rights to the Gsheet. When you are on the Spreadsheet, copy the ID from the URL
 
@@ -41,7 +51,9 @@ Follow the steps. If you get an error because the application is not verified, y
 ![](https://github.com/AmazingBeu/ManiacontrolPlugins/raw/master/docs/MatchManagerGSheet/Connect%20a%20device.png)
 ![](https://github.com/AmazingBeu/ManiacontrolPlugins/raw/master/docs/MatchManagerGSheet/Unverified%20App.png)
 
-When you have finished, you should see a message like this
+When you have finished, you should see a message like this:
+
+![](https://github.com/AmazingBeu/ManiacontrolPlugins/raw/master/docs/MatchManagerGSheet/Device%20connected.png)
 
 After that, all you have to do is type the command `//matchgsheet step2` to validate the connection. You can then type the command `//matchgsheet check` to verify that Maniacontrol has access to the Spreadsheet
 
